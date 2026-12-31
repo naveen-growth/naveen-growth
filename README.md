@@ -2,6 +2,13 @@
 
 <p align="center"><strong>AI-Driven Digital Marketer | Performance Marketer | AI Agents &amp; Automation</strong><br>Chennai, India · <a href="https://www.linkedin.com/in/naveenmurugesan2002"><strong>Connect on LinkedIn ↗</strong></a></p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/naveen-growth/naveen-growth/main/profile-visual-story.svg" alt="Designed professional overview, experience timeline, complete technology toolkit, case studies and education. Complete accessible text follows below." width="100%" /></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/naveenmurugesan2002"><strong>Connect on LinkedIn ↗</strong></a> · <a href="https://github.com/naveen-growth"><strong>GitHub</strong></a></p>
+
+<details>
+<summary><strong>Read the complete résumé in text (accessible / mobile)</strong></summary>
+
 ## 01 · About me
 
 I am a digital marketing professional with nearly three years of experience in performance marketing, SEO, SEM, social media, lead generation, CRM and business process automation. I combine paid media, analytics, creative production and AI-powered workflows to make marketing more measurable and efficient.
@@ -76,3 +83,5 @@ Training areas: Google Search, Display, Video and App Ads · Google Analytics ·
 ---
 
 <p align="center"><strong>Strategy first. Data always. Growth with purpose.</strong><br><a href="https://www.linkedin.com/in/naveenmurugesan2002">LinkedIn</a> · <a href="https://github.com/naveen-growth">GitHub</a></p>
+
+</details>
